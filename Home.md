@@ -1,4 +1,4 @@
-# Welcome to the **pomme 🍎** wiki!
+# Welcome to the **pom 🍎** wiki!
 
 ## Available functions :
 
