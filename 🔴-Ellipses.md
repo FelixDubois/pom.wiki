@@ -3,7 +3,7 @@
 ## [Here](https://en.wikipedia.org/wiki/Ellipse) you can find the wikipedia page for ellipses
 
 ```cpp
-pom_draw_ellipse(uint32_t *pixels, size_t width, size_t height, int cx, int cy, int rx, int ry, uint32_t color)
+void pom_draw_ellipse(uint32_t *pixels, size_t width, size_t height, int cx, int cy, int rx, int ry, uint32_t color)
 ```
 You must specify :
 - _pixels_ : the pixel array
@@ -17,7 +17,7 @@ You must specify :
 
 
 ```cpp
-pom_draw_rotated_ellipse(uint32_t *pixels, size_t width, size_t height, int cx, int cy, int rx, int ry, float angle, uint32_t color)
+void pom_draw_rotated_ellipse(uint32_t *pixels, size_t width, size_t height, int cx, int cy, int rx, int ry, float angle, uint32_t color)
 ```
 You must specify :
 - _pixels_ : the pixel array
