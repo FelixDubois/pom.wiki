@@ -1,8 +1,6 @@
-# Here is how you can draw ellipses !
-
 ## [Here](https://en.wikipedia.org/wiki/Ellipse) you can find the wikipedia page for ellipses
 
-### ▶️ Point in ellipse
+## ▶️ Point in ellipse
 ```cpp
 bool pom_is_in_ellipse(int x, int y, int x0, int y0, int a, int b, float angle)
 ```
@@ -15,7 +13,7 @@ You must specify :
 - _b_ : semi-minor axis (_ry_)
 - _angle_ : the orientation of the ellipse (**in degrees**)
 
-### ▶️ Draw
+## ▶️ Draw
 ```cpp
 void pom_draw_ellipse(uint32_t *pixels, size_t width, size_t height, int cx, int cy, int rx, int ry, uint32_t color)
 ```
@@ -29,7 +27,7 @@ You must specify :
 - _ry_ : semi-minor axis
 - _color_ : the drawing color (_hexadecimal format : 0xFFFFFFFF_)
 
-### ▶️ Draw with angle
+## ▶️ Draw with angle
 ```cpp
 void pom_draw_rotated_ellipse(uint32_t *pixels, size_t width, size_t height, int cx, int cy, int rx, int ry, float angle, uint32_t color)
 ```
