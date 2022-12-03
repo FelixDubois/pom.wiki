@@ -1,5 +1,3 @@
-# There is 2 way to save your image 💾
-
 ## ▶️ Use the **ppm** format: ([Wiki](https://en.wikipedia.org/wiki/Netpbm#File_formats))
 ```cpp
 int save_to_ppm(const char *filename, const uint32_t *pixels, size_t width, size_t height);
