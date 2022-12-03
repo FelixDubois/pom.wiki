@@ -2,4 +2,4 @@
 
 ### ▶️ [💾 Save](https://github.com/FelixDubois/pom/wiki/%F0%9F%92%BE-Save)
 
-### ▶️ [🔴 Ellipses](https://github.com/FelixDubois/pom/wiki/%F0%9F%92%BE-Save)
+### ▶️ [🔴 Ellipses](https://github.com/FelixDubois/pom/wiki/%F0%9F%94%B4-Ellipses)
