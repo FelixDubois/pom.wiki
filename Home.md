@@ -1,4 +1,4 @@
-### ▶️ [🧰 Utils](https://github.com/FelixDubois/pom/wiki/%F0%9F%A7%B0-Utils)
+### ▶️ [🧰 ToolBox](https://github.com/FelixDubois/pom/wiki/%F0%9F%A7%B0-Utils)
 
 ### ▶️ [💾 Save](https://github.com/FelixDubois/pom/wiki/%F0%9F%92%BE-Save)
 
